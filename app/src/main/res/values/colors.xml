@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Branding basado en tu icono -->
+    <color name="primary">#5A8DEE</color>
+    <color name="primaryDark">#3F6EDB</color>
+    <color name="secondary">#7B61FF</color>
+
+    <color name="background">#FFFFFF</color>
+    <color name="textPrimary">#1C1C1C</color>
+    <color name="textSecondary">#6B6B6B</color>
+
+</resources>

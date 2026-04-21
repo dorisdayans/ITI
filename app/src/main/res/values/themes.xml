@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Notes" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Colores principales -->
+        <item name="colorPrimary">@color/primary</item>  <!-- Colores principales de la app-->
+        <item name="colorOnPrimary">@color/white</item>  <!-- color del texto/iconos sobre el principal -->
+
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Fondo -->
+        <item name="android:colorBackground">@color/background</item>
+
+        <!-- Barra de estado opcional -->
+        <item name="android:statusBarColor">@color/primaryDark</item>
+
+    </style>
+
+    <style name="Theme.Notes" parent="Base.Theme.Notes" />
+</resources>

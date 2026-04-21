@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">NoteCheck</string>
+    <string name="hint_description">Digitar Nota</string>
+    <string name="dialog_title">¿Eliminar?</string>
+    <string name="dialog_delete_ok">Aceptar</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="validation_field_required">Campo requerido</string>
+    <string name="notes_pending">Pendientes</string>
+    <string name="notes_finished">Terminadas</string>
+</resources>
